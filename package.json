@@ -1,0 +1,21 @@
+{
+  "name": "assignment-3",
+  "version": "1.0.0",
+  "description": "Route Node.js Assignment 3 - Node Internals, Express CRUD with fs, and Bonus",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "start:dev": "node --watch index.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "crud",
+    "fs"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
